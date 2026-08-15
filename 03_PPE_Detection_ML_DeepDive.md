@@ -4,9 +4,20 @@
 
 ---
 
-## 1. 90-Second Interview Presentation (PPE Detection)
+## 1. 45–60 Second Simple & Natural PPE Detection Intro
 
-### Script
+### 🎯 Natural Pitch (Simple Words - Recommended for Interviews)
+> "**PPE Detection** is an AI safety system I built to check if industrial workers are wearing safety gear—like helmets and vests—in real-time video feeds.
+> 
+> **I managed the complete Machine Learning pipeline.** I collected and cleaned worker image datasets, annotated bounding boxes, and trained a YOLOv11 object detection model using GPU acceleration on Google Colab.
+> 
+> Since missing an unhelmeted worker in a factory is dangerous, I focused on optimizing model **Recall** to make sure false negatives were kept near zero.
+> 
+> This project gave me hands-on experience in computer vision, deep learning models, dataset preparation, and evaluation metrics like Precision and Recall."
+
+---
+
+### Detailed / Formal Script (Alternative)
 "My second major project is a computer vision safety monitoring system: **PPE (Personal Protective Equipment) Detection using YOLOv11**. The system automatically detects whether industrial workers are wearing mandatory protective gear—such as helmets, safety vests, and masks—in real-time image and video streams to enforce workplace safety compliance.
 
 **My primary contribution was owning the end-to-end Machine Learning pipeline**, including dataset preparation, annotation verification, model training, hyperparameter tuning, and quantitative evaluation.

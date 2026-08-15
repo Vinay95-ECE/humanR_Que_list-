@@ -4,9 +4,20 @@
 
 ---
 
-## 1. 90-Second Interview Presentation (AgroRent)
+## 1. 45–60 Second Simple & Natural AgroRent Intro
 
-### Script
+### 🎯 Natural Pitch (Simple Words - Recommended for Interviews)
+> "**AgroRent** is an online platform I built to help farmers rent agricultural equipment easily from nearby owners at affordable prices.
+> 
+> My partner worked on the React frontend, and **I handled the entire backend engineering using Node.js, Express, and MongoDB**.
+> 
+> My main job was to build secure REST APIs for login, equipment listings, and rental bookings. I implemented JWT for secure user sessions and bcrypt for password encryption. I also designed the MongoDB database schemas to link users, equipment, and bookings efficiently.
+> 
+> Overall, this project taught me how to structure backend code cleanly, handle API security, and manage database queries."
+
+---
+
+### Detailed / Formal Script (Alternative)
 "One of my primary projects is **AgroRent**, a full-stack agricultural equipment rental platform designed to connect farmers with equipment owners to make high-grade farming tools accessible via transparent rentals.
 
 We built the frontend using React with Vite and the backend using Node.js, Express.js, and MongoDB with Mongoose. **My primary contribution was owning the backend architecture, REST API design, database integration, authentication security, and deployment.**
